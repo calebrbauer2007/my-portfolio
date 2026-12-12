@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Portfolio</title>
+
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #193b57;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 25px;
+            max-width: 800px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #193b57;
+        }
+
+        p, li {
+            line-height: 1.6;
+        }
+
+        a {
+            color: #1673a5;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #193b57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Caleb Bauer</h1>
+        <p>Welcome to my personal portfolio website!</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            My name is Caleb Bauer. I am a student at Lincoln Land
+            Community College. I enjoy fishing, sports, agriculture,
+            and spending time outdoors. I have been involved in
+            football and FFA, and I enjoy learning new skills.
+        </p>
+        <p>
+            I am interested in continuing my education and exploring
+            career opportunities in the medical field. My goal is to
+            build a successful career while continuing to enjoy my
+            hobbies and interests.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Skills and Interests</h2>
+        <ul>
+            <li>Bass fishing</li>
+            <li>Football and athletics</li>
+            <li>Agriculture and farming</li>
+            <li>FFA and leadership activities</li>
+            <li>Working with livestock</li>
+            <li>Learning about healthcare careers</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>My Favorite Website</h2>
+        <p>
+            One of my favorite websites is
+            <a href="https://www.bassmaster.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+               Bassmaster
+            </a>.
+            I enjoy following bass fishing and learning more about
+            the sport.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Interests in Pictures</h2>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+             alt="Outdoor water scenery">
+        <p>I enjoy spending time outdoors and fishing.</p>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <p>Email: caleb@example.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Caleb Bauer. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
